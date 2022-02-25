@@ -1,9 +1,7 @@
-# 한빈
+# 🔥 한빈
 
-# 현진
-1. 자기소개
-이현진 
-특징 : 아아만 오백잔 만들다 옴
+# 🥤 이현진
+아아만 오백잔 만들다 온 개발 루키
 
 2. 맡았던 파트
 백그라운드
@@ -25,52 +23,48 @@
 
 
 # 태찬
-DAY 1 
--> router 분리와 작성방법 공부, Mysql 공부
--> front-end와 사용할 변수 , url 정리 
+## Daily Log
+#### DAY 1 
+- router 분리와 작성방법 공부, Mysql 공부
+- front-end와 사용할 변수 , url 정리 
 
-DAY 2
--> server.js파일 세팅 ,
--> 게시판에 사용되는 router들 board폴더 따로 생성해서 분리, 
--> list ,view ,write ,update ,delete의 get/post 구분   
--> 임시데이터값을 이용해서 
-board/list,board/view,board/write 부분 get,post 작성완료,작동확인
+#### DAY 2
+- server.js파일 세팅
+- 게시판에 사용되는 router들 board폴더 따로 생성해서 분리
+- list ,view ,write ,update ,delete의 get/post 구분   
+- 임시데이터값을 이용해서 board/list,board/view,board/write 부분 get,post 작성완료,작동확인
 
-DAY 2 
-->  임시데이터값을 이용해서 
-board/delete,board/update 부분 get,post 작성완료,작동확인
-->Access 함수생성해서 login이 안되있으면 게시판 접근불가하게 작업
+#### DAY 2 
+- 임시데이터값을 이용해서 board/delete,board/update 부분 get,post 작성완료,작동확인
+- Access 함수생성해서 login이 안되있으면 게시판 접근불가하게 작업
 
 
-DAY 3 
--> Mysql을 사용해서 DB Pool연결 세팅
--> SQL table [board] 스키마 작성
--> CRUD구축하는 MySQL 구문 공부
-->임시데이터값으로 사용했던 router들 sql구문으로 수정
+#### DAY 3 
+- Mysql을 사용해서 DB Pool연결 세팅
+- SQL table [board] 스키마 작성
+- CRUD구축하는 MySQL 구문 공부
+- 임시데이터값으로 사용했던 router들 sql구문으로 수정
 
-DAY 4 
--> router 수정 마무리
-->Limit 으로 게시판 페이징 작업
-->글 클릭시 조회수 올라가게 작업
+#### DAY 4 
+- router 수정 마무리
+- Limit 으로 게시판 페이징 작업
+- 글 클릭시 조회수 올라가게 작업
 
-DAY 5
-->로그인 아이디와 글작성자가 일치할때만 수정,삭제 가능하게 작업
-->게시판 페이징 마무리작업
-->글삭제시 idx값 조정
-->마무리 총 정리
+#### DAY 5
+- 로그인 아이디와 글작성자가 일치할때만 수정,삭제 가능하게 작업
+- 게시판 페이징 마무리작업
+- 글삭제시 idx값 조정
+- 마무리 총 정리
 
-* issue 상황
--update에 idx 값을 데이터에서 받아와야하는 상황에
- query에서 받아와서 오류가 떠가지고 알아차리는데 오래걸렸습니다.
--게시판 페이징 작업중 게시글이 늘어남에따라 페이지블록이 늘어나게끔 자동설정하는것을 
-교수님께서 알려주셔서 배웠습니다.
--글 삭제시 idx값이 붕 뜨는데 자동으로 내려주는 쿼리문을 적용시켰습니다.
--게시판 작성일에 년,월,일만 나오게하는 방법을 몰랐는데
-DATE_FORMAT구문을 사용해야한다는것을 배웠습니다.
--connectionLimit을 걸면 release( )를 사용해야한다는것을 배웠습니다
--다중 SQL쿼리문을 사용할때 multipleStatements:true 을 작성해야 된다는것을 배웠습니다.
+## Issue
+- update에 idx 값을 데이터에서 받아와야하는 상황에 query에서 받아와서 오류가 떠가지고 알아차리는데 오래걸렸습니다.
+- 게시판 페이징 작업중 게시글이 늘어남에따라 페이지블록이 늘어나게끔 자동설정하는것을 교수님께서 알려주셔서 배웠습니다.
+- 글 삭제시 idx값이 붕 뜨는데 자동으로 내려주는 쿼리문을 적용시켰습니다.
+- 게시판 작성일에 년,월,일만 나오게하는 방법을 몰랐는데 DATE_FORMAT구문을 사용해야한다는것을 배웠습니다.
+- connectionLimit을 걸면 release( )를 사용해야한다는것을 배웠습니다
+- 다중 SQL쿼리문을 사용할때 multipleStatements:true 을 작성해야 된다는것을 배웠습니다.
 
-*정리
+## 한마디
 안녕하세요 이번 팀 프로젝트의 5조 팀원 임태찬입니다.
 저는 게시판을 담당했는데요 , DB Pool을 연결하고,
 SQL구문을 이용한 CRUD작성을 구현해봤습니다.
@@ -84,6 +78,11 @@ SQL구문을 이용한 CRUD작성을 구현해봤습니다.
 엄청난 실력으로 담당하신 부분을 멋지게 완성해주신 현진님,
 몸이 아프셨는데도 끝까지 책임감을 가지고 해주신 화섭님께 
 감사드립니다.
+
+## Comment
+- @화섭 : 태찬님께서 쓰신 코드 많이 참고했어요 감사합니다~
+- @현진 : 조용하게 코드를 완성시키는 추진력이 대단해요!
+- @한빈 : 뚝딱하면 기능 하나 완성시켜주는 믿음직한 태찬님 👍
 
 
 # 화섭
