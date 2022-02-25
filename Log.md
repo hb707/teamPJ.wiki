@@ -22,39 +22,39 @@
 서로 같은 데이터를 부르는 변수명을 정하는것도 중요하단 것을 느꼈다. 코드에 집중해서 흐름을 깨닫는 법을 배웠다.
 
 
-# 태찬
+# 😎 태찬
 ## Daily Log
-#### DAY 1 
-- router 분리와 작성방법 공부, Mysql 공부
-- front-end와 사용할 변수 , url 정리 
+- DAY 1 
+ - router 분리와 작성방법 공부, Mysql 공부
+ - front-end와 사용할 변수 , url 정리 
 
-#### DAY 2
-- server.js파일 세팅
-- 게시판에 사용되는 router들 board폴더 따로 생성해서 분리
-- list ,view ,write ,update ,delete의 get/post 구분   
-- 임시데이터값을 이용해서 board/list,board/view,board/write 부분 get,post 작성완료,작동확인
+- DAY 2
+ - server.js파일 세팅
+ - 게시판에 사용되는 router들 board폴더 따로 생성해서 분리
+ - list ,view ,write ,update ,delete의 get/post 구분   
+ - 임시데이터값을 이용해서 board/list,board/view,board/write 부분 get,post 작성완료,작동확인
 
-#### DAY 2 
-- 임시데이터값을 이용해서 board/delete,board/update 부분 get,post 작성완료,작동확인
-- Access 함수생성해서 login이 안되있으면 게시판 접근불가하게 작업
+- DAY 2 
+ - 임시데이터값을 이용해서 board/delete,board/update 부분 get,post 작성완료,작동확인
+ - Access 함수생성해서 login이 안되있으면 게시판 접근불가하게 작업 
 
 
-#### DAY 3 
-- Mysql을 사용해서 DB Pool연결 세팅
-- SQL table [board] 스키마 작성
-- CRUD구축하는 MySQL 구문 공부
-- 임시데이터값으로 사용했던 router들 sql구문으로 수정
+- DAY 3 
+ - Mysql을 사용해서 DB Pool연결 세팅
+ - SQL table [board] 스키마 작성
+ - CRUD구축하는 MySQL 구문 공부
+ - 임시데이터값으로 사용했던 router들 sql구문으로 수정
 
-#### DAY 4 
-- router 수정 마무리
-- Limit 으로 게시판 페이징 작업
-- 글 클릭시 조회수 올라가게 작업
+- DAY 4 
+ - router 수정 마무리
+ - Limit 으로 게시판 페이징 작업
+ - 글 클릭시 조회수 올라가게 작업
 
-#### DAY 5
-- 로그인 아이디와 글작성자가 일치할때만 수정,삭제 가능하게 작업
-- 게시판 페이징 마무리작업
-- 글삭제시 idx값 조정
-- 마무리 총 정리
+- DAY 5
+ - 로그인 아이디와 글작성자가 일치할때만 수정,삭제 가능하게 작업
+ - 게시판 페이징 마무리작업
+ - 글삭제시 idx값 조정
+ - 마무리 총 정리
 
 ## Issue
 - update에 idx 값을 데이터에서 받아와야하는 상황에 query에서 받아와서 오류가 떠가지고 알아차리는데 오래걸렸습니다.
@@ -85,9 +85,10 @@ SQL구문을 이용한 CRUD작성을 구현해봤습니다.
 - @한빈 : 뚝딱하면 기능 하나 완성시켜주는 믿음직한 태찬님 👍
 
 
-# 화섭
-관리자 페이지를 만들었습니다. 관리자로 로그인하면 유저 등급조절과 관리자 권한으로 게시판 글 삭제가 가능하도록 만들었습니다.
+# 👊 화섭
+- 관리자 페이지를 만들었습니다. 관리자로 로그인하면 유저 등급조절과 관리자 권한으로 게시판 글 삭제가 가능하도록 만들었습니다.
 
+## Daily Log
 22일(작업1일차) - admin/user, admin/board 페이지 라우터 연결 및 get 작업
 23일(작업2일차) - 전일 작업내용 중 이슈처리(get연결 미숙했던 점) 작업
 24일(작업3일차) - DB연결 및 admin/board POST 작업을 통한 관리자권한 삭제기능
