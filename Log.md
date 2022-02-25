@@ -25,8 +25,8 @@
 # 😎 태찬
 ## Daily Log
 - DAY 1 
- - router 분리와 작성방법 공부, Mysql 공부
- - front-end와 사용할 변수 , url 정리 
+  - router 분리와 작성방법 공부, Mysql 공부
+  - front-end와 사용할 변수 , url 정리 
 
 - DAY 2
  - server.js파일 세팅
