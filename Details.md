@@ -14,8 +14,17 @@
 - 전화번호가 5자리 이하이면 경고창 띄우기
 
 ## 2-2. 환영
+- 가입 후 로그인은 되지 않은 상태
+- 가입한 회원의 정보를 가져와 화면에 보이게 함.
+
 ## 2-3. 로그인
+![login](https://user-images.githubusercontent.com/99451529/155875003-3373f230-1894-4b4a-90a2-208ea7340001.gif)
+- 로그인 후 메인화면 돌아가기
+
 ## 2-4. 로그아웃
+![logout](https://user-images.githubusercontent.com/99451529/155875140-a9839c2a-357d-4fde-8833-5b728732c44f.gif)
+
+
 ## 2-5. 마이페이지
 ## 2-6. 회원탈퇴
 
@@ -28,4 +37,9 @@
 
 # 4. 관리자
 ## 4-1. 유저관리
+![adminuser](https://user-images.githubusercontent.com/99451529/155876217-663a0e11-8287-423d-98df-baf1ddd5d9e4.gif)
+
+
 ## 4-2. 게시판관리
+![adminboard](https://user-images.githubusercontent.com/99451529/155876170-521e195d-7cec-4be9-8c55-10e315c62ea3.gif)
+
