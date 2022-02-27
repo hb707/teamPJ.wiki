@@ -1,7 +1,18 @@
 # 1. 메인
 
+![beforeloginmenu](https://user-images.githubusercontent.com/99451529/155874791-771de40c-2664-463f-aece-a185004d634d.gif)
+![afterloginmenu](https://user-images.githubusercontent.com/99451529/155874794-91b3c6cc-50e0-461f-80bf-73a2f4324b61.gif)
+- 로그인 전후 메뉴 구분
+
+
 # 2. 유저
 ## 2-1. 회원가입
+![join](https://user-images.githubusercontent.com/99451529/155874819-45166b72-3aa3-41cf-b5e7-61ee867dcdc5.gif)
+- 인풋 값 미입력시 경고창 띄우기
+- 아이디 중복 체크
+- 비밀번호 일치 여부 확인
+- 전화번호가 5자리 이하이면 경고창 띄우기
+
 ## 2-2. 환영
 ## 2-3. 로그인
 ## 2-4. 로그아웃
