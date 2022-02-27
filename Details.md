@@ -31,20 +31,20 @@
 # 3. 게시판
 - 로그인한 사용자만 접근 가능
 ## 3-1. 리스트
-<img width="640" alt="스크린샷 2022-02-27 오후 6 23 53" src="https://user-images.githubusercontent.com/99451529/155876672-8d9fedef-3d33-4359-ba6b-d6606dc6f351.png">
+- <img width="640" alt="스크린샷 2022-02-27 오후 6 23 53" src="https://user-images.githubusercontent.com/99451529/155876672-8d9fedef-3d33-4359-ba6b-d6606dc6f351.png"> <br>
 - 페이지 기능
 
 
 ## 3-2. 글쓰기
-<img width="640" alt="스크린샷 2022-02-27 오후 6 24 03" src="https://user-images.githubusercontent.com/99451529/155876673-72ec3a79-f369-4e09-b84f-516d980a9e31.png">
+- <img width="640" alt="스크린샷 2022-02-27 오후 6 24 03" src="https://user-images.githubusercontent.com/99451529/155876673-72ec3a79-f369-4e09-b84f-516d980a9e31.png">
 
 
 ## 3-3. 글보기
-<img width="640" alt="스크린샷 2022-02-27 오후 6 24 14" src="https://user-images.githubusercontent.com/99451529/155876677-3cb17257-78c7-44b8-afca-15c9a3a584eb.png">
+- <img width="640" alt="스크린샷 2022-02-27 오후 6 24 14" src="https://user-images.githubusercontent.com/99451529/155876677-3cb17257-78c7-44b8-afca-15c9a3a584eb.png"> <br>
 -  작성자와 관리자만 수정/삭제 버튼 보이도록
 
 ## 3-4. 글수정
-<img width="640" alt="스크린샷 2022-02-27 오후 6 24 34" src="https://user-images.githubusercontent.com/99451529/155876695-d885d1e5-0d91-4ca9-86ec-40bc2acbdc12.png">
+- <img width="640" alt="스크린샷 2022-02-27 오후 6 24 34" src="https://user-images.githubusercontent.com/99451529/155876695-d885d1e5-0d91-4ca9-86ec-40bc2acbdc12.png">
 
 
 ## 3-5. 글삭제
