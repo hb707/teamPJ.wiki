@@ -41,7 +41,7 @@
 
 ## 3-3. 글보기
 <img width="1417" alt="스크린샷 2022-02-27 오후 6 24 14" src="https://user-images.githubusercontent.com/99451529/155876677-3cb17257-78c7-44b8-afca-15c9a3a584eb.png">
-- 작성자와 관리자만 수정/삭제 버튼 보이도록
+-  작성자와 관리자만 수정/삭제 버튼 보이도록
 
 ## 3-4. 글수정
 <img width="1417" alt="스크린샷 2022-02-27 오후 6 24 34" src="https://user-images.githubusercontent.com/99451529/155876695-d885d1e5-0d91-4ca9-86ec-40bc2acbdc12.png">
